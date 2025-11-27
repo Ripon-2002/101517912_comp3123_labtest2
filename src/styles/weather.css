@@ -1,0 +1,28 @@
+.weather-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-top: 1rem;
+}
+
+.weather-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.weather-header img {
+  width: 60px;
+  height: 60px;
+}
+
+.weather-details {
+  text-align: left;
+  margin-top: 1rem;
+}
+
+.weather-details p {
+  margin: 0.25rem 0;
+}
